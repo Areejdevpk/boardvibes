@@ -305,7 +305,7 @@ flutter run
 
 ## 👩‍💻 Developer
 
-**Areej Fatima** Flutter & Android Developer at Figover EU OÜ
+**Areej Fatima** Flutter & Android Developer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-gold?style=flat-square)](https://areejfatima33.github.io/areej-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/areej-dev01/)
